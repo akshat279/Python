@@ -1,0 +1,236 @@
+2026-04-24 11:25:24 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-24 11:25:33 | INFO     | No existing tickets.json found — starting fresh.
+2026-04-24 11:25:33 | INFO     | System started. 0 existing ticket(s) loaded.
+2026-04-24 11:25:33 | WARNING  | No tickets to back up.
+2026-04-24 11:25:33 | INFO     | System shutdown — data saved and backed up.
+2026-04-24 11:29:01 | INFO     | No existing tickets.json found — starting fresh.
+2026-04-24 11:29:01 | INFO     | System started. 0 existing ticket(s) loaded.
+2026-04-24 11:29:53 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-24 11:29:53 | DEBUG    | Saved 1 tickets to tickets.json
+2026-04-24 11:29:53 | INFO     | Ticket Created: TKT-20260424-2953 | Type: Incident | Priority: P4 | Category: Internet Down
+2026-04-24 11:34:23 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-24 11:34:23 | DEBUG    | Saved 2 tickets to tickets.json
+2026-04-24 11:34:23 | INFO     | Service Request Created: TKT-20260424-3423 | Type: Access Request
+2026-04-24 11:35:01 | WARNING  | Search: Ticket ID '2' not found.
+2026-04-24 11:35:40 | WARNING  | Search: Ticket ID '│ TKT-20260424-2953' not found.
+2026-04-24 11:36:19 | INFO     | Ticket TKT-20260424-2953 status: Open → In Progress
+2026-04-24 11:36:19 | DEBUG    | Saved 2 tickets to tickets.json
+2026-04-24 11:38:16 | INFO     | Daily Summary Report generated.
+2026-04-24 11:38:31 | INFO     | Monthly Trend Report generated.
+2026-04-24 11:39:08 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-24 11:39:08 | INFO     | Change TKT-20260424-3908 risk assessed: High
+2026-04-24 11:39:08 | DEBUG    | Saved 3 tickets to tickets.json
+2026-04-24 11:39:08 | INFO     | Change Request Created: TKT-20260424-3908
+2026-04-24 11:39:19 | INFO     | Backup created: 3 tickets exported to backup.csv
+2026-04-24 11:41:17 | INFO     | Loaded 3 tickets from tickets.json
+2026-04-24 11:41:17 | INFO     | System started. 3 existing ticket(s) loaded.
+2026-04-24 11:52:30 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-24 11:52:30 | DEBUG    | Saved 4 tickets to tickets.json
+2026-04-24 11:52:30 | INFO     | Ticket Created: TKT-20260424-5230 | Type: Incident | Priority: P4 | Category: Internet Down
+2026-04-24 11:58:01 | INFO     | Loaded 4 tickets from tickets.json
+2026-04-24 11:58:01 | INFO     | System started. 4 existing ticket(s) loaded.
+2026-04-24 11:58:41 | DEBUG    | Priority auto-assigned: P2 (matched 'network issue')
+2026-04-24 11:58:41 | DEBUG    | Saved 5 tickets to tickets.json
+2026-04-24 11:58:41 | INFO     | Ticket Created: TKT-20260424-5841 | Type: Incident | Priority: P2 | Category: Internet Down
+2026-04-24 12:00:28 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-24 12:00:28 | DEBUG    | Saved 6 tickets to tickets.json
+2026-04-24 12:00:28 | INFO     | Service Request Created: TKT-20260424-0028 | Type: Access Request
+2026-04-24 12:02:21 | INFO     | Ticket TKT-20260424-5841 status: Open → Open
+2026-04-24 12:02:21 | DEBUG    | Saved 6 tickets to tickets.json
+2026-04-24 12:02:41 | INFO     | Ticket TKT-20260424-2953 closed.
+2026-04-24 12:02:41 | DEBUG    | Saved 6 tickets to tickets.json
+2026-04-24 12:03:05 | DEBUG    | Saved 5 tickets to tickets.json
+2026-04-24 12:03:05 | INFO     | Ticket Deleted: TKT-20260424-3423
+2026-04-24 12:03:24 | INFO     | Daily Summary Report generated.
+2026-04-24 12:03:34 | INFO     | Monthly Trend Report generated.
+2026-04-24 12:05:10 | DEBUG    | Priority auto-assigned: P3 (matched 'hanging')
+2026-04-24 12:05:10 | INFO     | Change TKT-20260424-0510 risk assessed: High
+2026-04-24 12:05:10 | DEBUG    | Saved 6 tickets to tickets.json
+2026-04-24 12:05:10 | INFO     | Change Request Created: TKT-20260424-0510
+2026-04-24 12:05:19 | INFO     | Backup created: 6 tickets exported to backup.csv
+2026-04-30 03:55:00 | INFO     | Loaded 6 tickets from tickets.json
+2026-04-30 03:55:05 | INFO     | Loaded 6 tickets from tickets.json
+2026-04-30 03:55:05 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 03:55:21 | INFO     | Loaded 6 tickets from tickets.json
+2026-04-30 03:55:21 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 03:55:21 | INFO     | Loaded 6 tickets from tickets.json
+2026-04-30 03:55:21 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 03:56:27 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-30 03:56:27 | DEBUG    | Saved 7 tickets to tickets.json
+2026-04-30 03:56:27 | INFO     | Ticket Created: TKT-20260430-5627 | Type: Incident | Priority: P4 | Category: Application Crash
+2026-04-30 03:56:27 | INFO     | [SERVICENOW] Incident Created: INC0001001 | Priority: P4 | Linked to: TKT-20260430-5627
+2026-04-30 03:56:27 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-5627] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-5627\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 03:56:27 | ERROR    | Integration error for TKT-20260430-5627: 'charmap' codec can't encode character '\U0001f517' in position 2: character maps to <undefined>
+2026-04-30 03:56:27 | INFO     | [API] Ticket created: TKT-20260430-5627 | Type: incident
+2026-04-30 03:56:27 | INFO     | [SERVICENOW] Incident Created: INC0001002 | Priority: P4 | Linked to: TKT-20260430-5627
+2026-04-30 03:56:27 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-5627] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-5627\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 03:56:27 | ERROR    | [API] Ticket creation error: 'charmap' codec can't encode character '\U0001f517' in position 2: character maps to <undefined>
+2026-04-30 03:56:40 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-30 03:56:40 | DEBUG    | Saved 8 tickets to tickets.json
+2026-04-30 03:56:40 | INFO     | Ticket Created: TKT-20260430-5640 | Type: Incident | Priority: P4 | Category: Application Crash
+2026-04-30 03:56:40 | INFO     | [SERVICENOW] Incident Created: INC0001003 | Priority: P4 | Linked to: TKT-20260430-5640
+2026-04-30 03:56:40 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-5640] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-5640\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 03:56:40 | ERROR    | Integration error for TKT-20260430-5640: 'charmap' codec can't encode character '\U0001f517' in position 2: character maps to <undefined>
+2026-04-30 03:56:40 | INFO     | [API] Ticket created: TKT-20260430-5640 | Type: incident
+2026-04-30 03:56:40 | INFO     | [SERVICENOW] Incident Created: INC0001004 | Priority: P4 | Linked to: TKT-20260430-5640
+2026-04-30 03:56:40 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-5640] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-5640\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 03:56:40 | ERROR    | [API] Ticket creation error: 'charmap' codec can't encode character '\U0001f517' in position 2: character maps to <undefined>
+2026-04-30 03:57:00 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-30 03:57:00 | DEBUG    | Saved 9 tickets to tickets.json
+2026-04-30 03:57:00 | INFO     | Ticket Created: TKT-20260430-5700 | Type: Incident | Priority: P4 | Category: Application Crash
+2026-04-30 03:57:00 | INFO     | [SERVICENOW] Incident Created: INC0001005 | Priority: P4 | Linked to: TKT-20260430-5700
+2026-04-30 03:57:00 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-5700] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-5700\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 03:57:00 | ERROR    | Integration error for TKT-20260430-5700: 'charmap' codec can't encode character '\U0001f517' in position 2: character maps to <undefined>
+2026-04-30 03:57:00 | INFO     | [API] Ticket created: TKT-20260430-5700 | Type: incident
+2026-04-30 03:57:00 | INFO     | [SERVICENOW] Incident Created: INC0001006 | Priority: P4 | Linked to: TKT-20260430-5700
+2026-04-30 03:57:00 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-5700] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-5700\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 03:57:00 | ERROR    | [API] Ticket creation error: 'charmap' codec can't encode character '\U0001f517' in position 2: character maps to <undefined>
+2026-04-30 03:59:26 | INFO     | Loaded 9 tickets from tickets.json
+2026-04-30 03:59:26 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 03:59:26 | INFO     | Loaded 9 tickets from tickets.json
+2026-04-30 03:59:26 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:00:31 | DEBUG    | No keyword match found — defaulting to P4
+2026-04-30 04:00:31 | DEBUG    | Saved 10 tickets to tickets.json
+2026-04-30 04:00:31 | INFO     | Ticket Created: TKT-20260430-0031 | Type: Incident | Priority: P4 | Category: Application Crash
+2026-04-30 04:00:31 | INFO     | [SERVICENOW] Incident Created: INC0001001 | Priority: P4 | Linked to: TKT-20260430-0031
+2026-04-30 04:00:31 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-0031] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-0031\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 04:00:31 | INFO     | [JIRA] Bug Task Created: ITS-1 | Priority: Low | Linked to: TKT-20260430-0031
+2026-04-30 04:00:31 | INFO     | [AZURE BOARDS] Work Item #101 (Bug) created | Sprint: Sprint 1 | Linked to: TKT-20260430-0031
+2026-04-30 04:00:31 | INFO     | [API] Ticket created: TKT-20260430-0031 | Type: incident
+2026-04-30 04:00:31 | INFO     | [SERVICENOW] Incident Created: INC0001002 | Priority: P4 | Linked to: TKT-20260430-0031
+2026-04-30 04:00:31 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-0031] Application Crash \u2014 System not logging in since 9 AM, showing error message on login page",
+  "description": "Issue reported by John Doe (Finance).\n\nCategory: Application Crash\nInternal Ticket ID: TKT-20260430-0031\n\nDescription:\nSystem not logging in since 9 AM, showing error message on login page",
+  "caller_id": "John Doe",
+  "category": "Application Crash",
+  "priority": "4",
+  "impact": "3",
+  "urgency": "3",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 04:00:31 | INFO     | [JIRA] Bug Task Created: ITS-2 | Priority: Low | Linked to: TKT-20260430-0031
+2026-04-30 04:00:31 | INFO     | [API] Bug detected — Jira task created: ITS-2
+2026-04-30 04:00:31 | INFO     | [AZURE BOARDS] Work Item #102 (Bug) created | Sprint: Sprint 1 | Linked to: TKT-20260430-0031
+2026-04-30 04:02:38 | INFO     | Loaded 10 tickets from tickets.json
+2026-04-30 04:02:38 | DEBUG    | Priority auto-assigned: P1 (matched 'server crash')
+2026-04-30 04:02:38 | DEBUG    | Saved 11 tickets to tickets.json
+2026-04-30 04:02:38 | INFO     | Ticket Created: TKT-20260430-0238 | Type: Incident | Priority: P1 | Category: Server Down
+2026-04-30 04:02:38 | INFO     | [SERVICENOW] Incident Created: INC0001001 | Priority: P1 | Linked to: TKT-20260430-0238
+2026-04-30 04:02:38 | DEBUG    | [SERVICENOW] API Payload: {
+  "short_description": "[TKT-20260430-0238] Server Down \u2014 Server crash detected on main server",
+  "description": "Issue reported by Test User (IT).\n\nCategory: Server Down\nInternal Ticket ID: TKT-20260430-0238\n\nDescription:\nServer crash detected on main server",
+  "caller_id": "Test User",
+  "category": "Server Down",
+  "priority": "1",
+  "impact": "1",
+  "urgency": "1",
+  "assignment_group": "IT Support",
+  "state": "1",
+  "contact_type": "Self-service"
+}
+2026-04-30 04:02:38 | INFO     | [JIRA] Bug Task Created: ITS-1 | Priority: Highest | Linked to: TKT-20260430-0238
+2026-04-30 04:02:38 | INFO     | [AZURE BOARDS] Work Item #101 (Bug) created | Sprint: Sprint 1 | Linked to: TKT-20260430-0238
+2026-04-30 04:05:40 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:05:40 | INFO     | System started. 11 existing ticket(s) loaded.
+2026-04-30 04:06:01 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:06:01 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:06:01 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:06:01 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:07:56 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:07:56 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:08:22 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:08:22 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:08:24 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:08:24 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:09:32 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:09:32 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:10:19 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:10:19 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:11:12 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:11:12 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:11:31 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:11:31 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:11:33 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:11:33 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:12:06 | INFO     | Loaded 11 tickets from tickets.json
+2026-04-30 04:12:06 | INFO     | [API] Flask server starting on http://localhost:5000
+2026-04-30 04:12:15 | INFO     | Loaded 11 tickets from tickets.json

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Support - Submit Ticket</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            min-height: 100vh;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            color: #38bdf8;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        /* Workflow Steps */
+        .workflow {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .workflow-step {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 8px;
+            padding: 10px 16px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #94a3b8;
+            min-width: 120px;
+        }
+
+        .workflow-step .icon {
+            font-size: 1.4rem;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .workflow-step .arrow {
+            color: #38bdf8;
+            font-size: 1.2rem;
+            align-self: center;
+        }
+
+        /* Form Card */
+        .form-card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(56, 189, 248, 0.15);
+            border-radius: 16px;
+            padding: 36px;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-card h2 {
+            color: #38bdf8;
+            margin-bottom: 24px;
+            font-size: 1.3rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        input, select, textarea {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            border-radius: 8px;
+            padding: 12px 16px;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1);
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        select {
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+            color: #0f172a;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: transform 0.15s, box-shadow 0.2s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.3);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Result Card */
+        .result-card {
+            margin-top: 30px;
+            background: rgba(30, 41, 59, 0.8);
+            border-radius: 16px;
+            padding: 30px;
+            border: 1px solid rgba(56, 189, 248, 0.15);
+            display: none;
+        }
+
+        .result-card.show { display: block; }
+        .result-card.success { border-color: rgba(34, 197, 94, 0.4); }
+        .result-card.error { border-color: rgba(239, 68, 68, 0.4); }
+
+        .result-card h3 {
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .result-card.success h3 { color: #22c55e; }
+        .result-card.error h3 { color: #ef4444; }
+
+        .integration-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .integration-list li {
+            padding: 10px 14px;
+            background: rgba(15, 23, 42, 0.5);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+        }
+
+        .integration-list .label { color: #94a3b8; }
+        .integration-list .value { color: #38bdf8; font-weight: 600; }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .badge-success { background: rgba(34, 197, 94, 0.15); color: #22c55e; }
+        .badge-bug { background: rgba(239, 68, 68, 0.15); color: #ef4444; }
+        .badge-info { background: rgba(56, 189, 248, 0.15); color: #38bdf8; }
+
+        @media (max-width: 600px) {
+            .form-row { grid-template-columns: 1fr; }
+            .workflow { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🖥 IT Support Ticket System</h1>
+            <p>Submit your issue and it will be tracked across ServiceNow, Jira, and Azure Boards</p>
+        </div>
+
+        <!-- Workflow Visualization -->
+        <div class="workflow">
+            <div class="workflow-step">
+                <span class="icon">📝</span>
+                1. Submit Issue
+            </div>
+            <div class="workflow-step">
+                <span class="icon">🐍</span>
+                2. Python Backend
+            </div>
+            <div class="workflow-step">
+                <span class="icon">🔗</span>
+                3. ServiceNow Ticket
+            </div>
+            <div class="workflow-step">
+                <span class="icon">🐛</span>
+                4. Jira (if bug)
+            </div>
+            <div class="workflow-step">
+                <span class="icon">📋</span>
+                5. Azure Boards
+            </div>
+            <div class="workflow-step">
+                <span class="icon">✅</span>
+                6. Resolved
+            </div>
+        </div>
+
+        <!-- Ticket Form -->
+        <div class="form-card">
+            <h2>📝 Submit a New Ticket</h2>
+            <form id="ticketForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="employee_name">Employee Name *</label>
+                        <input type="text" id="employee_name" name="employee_name"
+                               placeholder="e.g. Akshat Tiwari" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <input type="text" id="department" name="department"
+                               placeholder="e.g. Finance" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="category">Category *</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select category...</option>
+                            <option value="Server Down">Server Down</option>
+                            <option value="Internet Down">Internet Down</option>
+                            <option value="Laptop Slow">Laptop Slow</option>
+                            <option value="Password Reset">Password Reset</option>
+                            <option value="Printer Issue">Printer Issue</option>
+                            <option value="Outlook Issue">Outlook Issue</option>
+                            <option value="Disk Space Full">Disk Space Full</option>
+                            <option value="High CPU Usage">High CPU Usage</option>
+                            <option value="Application Crash">Application Crash</option>
+                            <option value="Software Installation">Software Installation</option>
+                            <option value="Access Request">Access Request</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket_type">Ticket Type *</label>
+                        <select id="ticket_type" name="ticket_type" required>
+                            <option value="incident">Incident (something broken)</option>
+                            <option value="service_request">Service Request (need something)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <label for="issue_description">Issue Description *</label>
+                        <textarea id="issue_description" name="issue_description"
+                                  placeholder="Describe the issue in detail... e.g. 'System not logging in since 9 AM, showing error message on login page.'"
+                                  required></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    🚀 Submit Ticket
+                </button>
+            </form>
+        </div>
+
+        <!-- Result Display -->
+        <div class="result-card" id="resultCard">
+            <h3 id="resultTitle"></h3>
+            <ul class="integration-list" id="resultList"></ul>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("ticketForm").addEventListener("submit", async function(e) {
+            e.preventDefault();
+
+            const btn = document.getElementById("submitBtn");
+            btn.disabled = true;
+            btn.textContent = "⏳ Processing...";
+
+            const formData = {
+                employee_name: document.getElementById("employee_name").value,
+                department: document.getElementById("department").value,
+                category: document.getElementById("category").value,
+                ticket_type: document.getElementById("ticket_type").value,
+                issue_description: document.getElementById("issue_description").value,
+            };
+
+            try {
+                const response = await fetch("/api/tickets", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(formData),
+                });
+
+                const result = await response.json();
+                const resultCard = document.getElementById("resultCard");
+                const resultTitle = document.getElementById("resultTitle");
+                const resultList = document.getElementById("resultList");
+
+                resultCard.classList.add("show");
+                resultList.innerHTML = "";
+
+                if (response.ok) {
+                    resultCard.className = "result-card show success";
+                    resultTitle.textContent = "✅ Ticket Created Successfully!";
+
+                    const t = result.ticket;
+                    const i = result.integrations;
+
+                    const items = [
+                        { label: "Ticket ID", value: t.ticket_id, badge: "info" },
+                        { label: "Type", value: t.type },
+                        { label: "Priority", value: t.priority, badge: t.priority === "P1" || t.priority === "P2" ? "bug" : "info" },
+                        { label: "Status", value: t.status, badge: "success" },
+                        { label: "ServiceNow Incident", value: i.servicenow.incident_number, badge: "info" },
+                        { label: "Jira Bug Task", value: i.jira.is_bug ? i.jira.task_key : "Not a bug — skipped", badge: i.jira.is_bug ? "bug" : null },
+                        { label: "Azure Boards Item", value: "#" + i.azure_boards.work_item_id + " (" + i.azure_boards.type + ")", badge: "info" },
+                        { label: "Sprint", value: i.azure_boards.sprint },
+                    ];
+
+                    items.forEach(item => {
+                        const li = document.createElement("li");
+                        let valueHTML = item.value;
+                        if (item.badge) {
+                            valueHTML = `<span class="badge badge-${item.badge}">${item.value}</span>`;
+                        }
+                        li.innerHTML = `<span class="label">${item.label}</span><span class="value">${valueHTML}</span>`;
+                        resultList.appendChild(li);
+                    });
+
+                    // Reset form
+                    document.getElementById("ticketForm").reset();
+                } else {
+                    resultCard.className = "result-card show error";
+                    resultTitle.textContent = "❌ Error";
+                    const li = document.createElement("li");
+                    li.innerHTML = `<span class="label">Message</span><span class="value">${result.error}</span>`;
+                    resultList.appendChild(li);
+                }
+            } catch (err) {
+                const resultCard = document.getElementById("resultCard");
+                resultCard.className = "result-card show error";
+                document.getElementById("resultTitle").textContent = "❌ Connection Error";
+                document.getElementById("resultList").innerHTML =
+                    `<li><span class="label">Error</span><span class="value">${err.message}</span></li>`;
+            } finally {
+                btn.disabled = false;
+                btn.textContent = "🚀 Submit Ticket";
+            }
+        });
+    </script>
+</body>
+</html>

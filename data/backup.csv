@@ -1,0 +1,7 @@
+ticket_id,employee_name,department,issue_description,category,priority,status,created_at,updated_at,closed_at,ticket_type,sla_time_hours,sla_breached,escalated,change_type,risk_level,approval_status,implementation_plan,request_type
+TKT-20260424-2953,akshat,it,technical defect,Internet Down,P4,Closed,2026-04-24 11:29:53,2026-04-24 12:02:41,2026-04-24 12:02:41,Incident,24.0,False,False,,,,,
+TKT-20260424-3908,akshat,it,dadasdas,tech,P4,Open,2026-04-24 11:39:08,2026-04-24 11:39:08,,ChangeRequest,,,,Emergency,High,Pending,,
+TKT-20260424-5230,Akshat Tiwari,IT,Internet is inconsistent,Internet Down,P4,Open,2026-04-24 11:52:30,2026-04-24 11:52:30,,Incident,24.0,False,False,,,,,
+TKT-20260424-5841,Akshat Tiwari,IT,Network Issue,Internet Down,P2,Open,2026-04-24 11:58:41,2026-04-24 12:02:21,,Incident,4.0,False,False,,,,,
+TKT-20260424-0028,Rahul,Finance,Server Issue,Access Request,P4,Open,2026-04-24 12:00:28,2026-04-24 12:00:28,,ServiceRequest,,,,,,Pending,,Access Request
+TKT-20260424-0510,Akshat,IT,Changing the issue,Network Change,P3,Open,2026-04-24 12:05:10,2026-04-24 12:05:10,,ChangeRequest,,,,Emergency,High,Pending,,
